@@ -1,0 +1,1 @@
+CookiOS is the first graphical operating system to be intended as a linux distro and a full opreating system written in python
